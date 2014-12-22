@@ -23,28 +23,30 @@ one collection, many resources (e.g. ruby, javascript, html/css, html5, css3, et
 # 2. HTML, CSS & Javascript
 
 ### Tutorials
-* http://opentechschool.github.io/html-css-beginners/
-* http://opentechschool.github.io/advanced-css/
-* http://opentechschool.github.io/js-beginners-4h-workshop-1/
-* http://opentechschool.github.io/js-beginners-day2/
-* http://opentechschool.github.io/social-coding/
-* http://opentechschool.github.io/github-from-scratch/
+* http://opentechschool.github.io/html-css-beginners/ (html & css)
+* http://opentechschool.github.io/advanced-css/ (html & css)
+* http://opentechschool.github.io/js-beginners-4h-workshop-1/ (javascript)
+* http://opentechschool.github.io/js-beginners-day2/ (javascript)
+* http://opentechschool.github.io/social-coding/ (github)
+* http://opentechschool.github.io/github-from-scratch/(github)
+* http://www.codecademy.com/tracks/web (html & css)
+* http://www.codecademy.com/tracks/javascript (javascript)
 
 ### Documentary
-* https://developer.mozilla.org/de/docs/Web/HTML
-* https://developer.mozilla.org/de/docs/Web/HTML/HTML5
-* https://developer.mozilla.org/de/docs/Web/CSS
-* https://developer.mozilla.org/en-US/docs/Web/CSS/CSS3
-* https://developer.mozilla.org/de/docs/Web/JavaScript
+* https://developer.mozilla.org/de/docs/Web/HTML (html)
+* https://developer.mozilla.org/de/docs/Web/HTML/HTML5 (html5)
+* https://developer.mozilla.org/de/docs/Web/CSS (css)
+* https://developer.mozilla.org/en-US/docs/Web/CSS/CSS3 (css3)
+* https://developer.mozilla.org/de/docs/Web/JavaScript (javascript)
 
 ---
 # 3. Python & Django
 
 ### Tutorials
-* http://opentechschool.github.io/python-beginners/
-* http://opentechschool.github.io/python-flask/
-* http://opentechschool.github.io/python-data-intro/
-* http://django-marcador.keimlink.de/
+* http://opentechschool.github.io/python-beginners/ (python)
+* http://opentechschool.github.io/python-flask/ (python)
+* http://opentechschool.github.io/python-data-intro/ (python)
+* http://django-marcador.keimlink.de/ (django)
 
 ---
 # 4. CMS
