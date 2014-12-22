@@ -1,3 +1,10 @@
+resources
+=========
+
+one collection, many resources (e.g. ruby, javascript, html/css, html5, css3, etc.)
+
+# RUBY
+
 ### Installation
 * http://guides.railsgirls.com/install/
 * http://docs.railsbridge.org/installfest/choose_your_operating_system
@@ -6,16 +13,23 @@
 * http://www.github.com
 * https://bitbucket.org/
 
-### Coding Courses
+### Tutorials
 * http://www.codecademy.com/tracks/ruby
 * http://tryruby.org/
 * https://www.codeschool.com/
+* http://rubykoans.com/
+* https://rubymonk.com/
 
-### CMS
+### Books
+* https://www.railstutorial.org/
+
+---
+
+# CMS
 * http://jekyllrb.com/
 * http://getkirby.com
 
-### Frameworks
+# Frameworks
 * http://foundation.zurb.com/
 * http://getbootstrap.com/
 * http://eiskis.net/layers/
@@ -33,17 +47,10 @@
 * http://thatcoolguy.github.io/gridless-boilerplate/
 * http://getskel.com/
 
-### Modules
-
-
-### Hosting
+# Hosting
 * https://www.heroku.com/
 * https://shellycloud.com/
 
-### Continuous Delivery & Integration
+# Continuous Delivery & Integration
 * https://travis-ci.org/
 * https://codeship.com/
-
-### Books
-* https://www.railstutorial.org/
-
