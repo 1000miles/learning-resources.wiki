@@ -3,7 +3,7 @@ resources
 
 one collection, many resources (e.g. ruby, javascript, html/css, html5, css3, etc.)
 
-# RUBY
+# 1. RUBY
 
 ### Installation
 * http://guides.railsgirls.com/install/
@@ -25,11 +25,11 @@ one collection, many resources (e.g. ruby, javascript, html/css, html5, css3, et
 
 ---
 
-# CMS
+# 2. CMS
 * http://jekyllrb.com/
 * http://getkirby.com
 
-# Frameworks
+# 3. Frameworks
 * http://foundation.zurb.com/
 * http://getbootstrap.com/
 * http://eiskis.net/layers/
@@ -47,10 +47,10 @@ one collection, many resources (e.g. ruby, javascript, html/css, html5, css3, et
 * http://thatcoolguy.github.io/gridless-boilerplate/
 * http://getskel.com/
 
-# Hosting
+# 4. Hosting
 * https://www.heroku.com/
 * https://shellycloud.com/
 
-# Continuous Delivery & Integration
+# 5. Continuous Delivery & Integration
 * https://travis-ci.org/
 * https://codeship.com/
