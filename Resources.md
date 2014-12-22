@@ -1,4 +1,4 @@
-resources
+Resources
 =========
 
 one collection, many resources (e.g. ruby, javascript, html/css, html5, css3, etc.)
@@ -9,10 +9,6 @@ one collection, many resources (e.g. ruby, javascript, html/css, html5, css3, et
 * http://guides.railsgirls.com/install/
 * http://docs.railsbridge.org/installfest/choose_your_operating_system
 
-### Repositories 
-* http://www.github.com
-* https://bitbucket.org/
-
 ### Tutorials
 * http://www.codecademy.com/tracks/ruby
 * http://tryruby.org/
@@ -21,15 +17,43 @@ one collection, many resources (e.g. ruby, javascript, html/css, html5, css3, et
 * https://rubymonk.com/
 
 ### Books
-* https://www.railstutorial.org/
+* https://www.railstutorial.org/book
 
 ---
+# 2. HTML, CSS & Javascript
 
-# 2. CMS
+### Tutorials
+* http://opentechschool.github.io/html-css-beginners/
+* http://opentechschool.github.io/advanced-css/
+* http://opentechschool.github.io/js-beginners-4h-workshop-1/
+* http://opentechschool.github.io/js-beginners-day2/
+* http://opentechschool.github.io/social-coding/
+* http://opentechschool.github.io/github-from-scratch/
+
+### Documentary
+* https://developer.mozilla.org/de/docs/Web/HTML
+* https://developer.mozilla.org/de/docs/Web/HTML/HTML5
+* https://developer.mozilla.org/de/docs/Web/CSS
+* https://developer.mozilla.org/en-US/docs/Web/CSS/CSS3
+* https://developer.mozilla.org/de/docs/Web/JavaScript
+
+---
+# 3. Python & Django
+
+### Tutorials
+* http://opentechschool.github.io/python-beginners/
+* http://opentechschool.github.io/python-flask/
+* http://opentechschool.github.io/python-data-intro/
+* http://django-marcador.keimlink.de/
+
+---
+# 4. CMS
+
 * http://jekyllrb.com/
 * http://getkirby.com
 
-# 3. Frameworks
+---
+# 5. Frameworks
 * http://foundation.zurb.com/
 * http://getbootstrap.com/
 * http://eiskis.net/layers/
@@ -47,10 +71,17 @@ one collection, many resources (e.g. ruby, javascript, html/css, html5, css3, et
 * http://thatcoolguy.github.io/gridless-boilerplate/
 * http://getskel.com/
 
-# 4. Hosting
+---
+# 6. Repositories 
+* http://www.github.com
+* https://bitbucket.org/
+
+---
+# 7. Hosting
 * https://www.heroku.com/
 * https://shellycloud.com/
 
-# 5. Continuous Delivery & Integration
+---
+# 8. Continuous Delivery & Integration
 * https://travis-ci.org/
 * https://codeship.com/
