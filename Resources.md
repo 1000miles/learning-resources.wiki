@@ -85,5 +85,23 @@ one collection, many resources (e.g. ruby, javascript, html/css, html5, css3, et
 
 ---
 # 8. Continuous Delivery & Integration
-* https://travis-ci.org/
-* https://codeship.com/
+* https://travis-ci.org (free for open source projects)
+* https://codeship.com (free limited builds, free for open source)
+
+---
+# 9. Testing Tools
+* https://spoon.net/ (public repositories for free)
+* https://saucelabs.com/ (free for open source projects)
+
+---
+# 10. Project Management
+* http://www.trello.com (free limited features, unlimited boards & accounts)
+* http://www.waffle.io (public repos, free for open source)
+* http://www.podio.com (free for up to 5 persons)
+
+---
+# 11. Organize Yourself Tools
+* https://www.wunderlist.com (limited free access)
+* https://www.rememberthemilk.com (limited free access)
+* https://evernote.com (limited free access)
+
