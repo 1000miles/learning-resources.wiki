@@ -105,3 +105,7 @@ one collection, many resources (e.g. ruby, javascript, html/css, html5, css3, et
 * https://www.rememberthemilk.com (limited free access)
 * https://evernote.com (limited free access)
 
+---
+# 12. Documentation
+* http://pad.riseup.net
+* www.cheatography.com
