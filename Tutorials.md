@@ -5,12 +5,8 @@ one collection, many resources (e.g. ruby, javascript, html/css, html5, css3, et
 
 # 1. RUBY
 
-### Installation
-* http://guides.railsgirls.com/install/
-* http://docs.railsbridge.org/installfest/choose_your_operating_system
-
 ### Online Tutorials
-* http://railsgirlsberlin.github.io/basic-curriculum/attendee_tutorial.html (Build your first app)
+* http://ruby-for-beginners.rubymonstas.org/
 * http://www.codecademy.com/tracks/ruby
 * http://tryruby.org/
 * https://www.codeschool.com/ Some free courses ($= sometimes they offer trial periods and discounts)
@@ -18,7 +14,7 @@ one collection, many resources (e.g. ruby, javascript, html/css, html5, css3, et
 * https://rubymonk.com/
 * http://www.codewars.com/
 * http://ruby.learncodethehardway.org (Learn Ruby from exercises and step by step.)
-* http://railsforzombies.org/
+
 
 ### Video Tutorials
 * http://www.lynda.com/ (Very good explanations, ruby basics and rails 4.0 ($= Few days trial))
@@ -34,16 +30,32 @@ one collection, many resources (e.g. ruby, javascript, html/css, html5, css3, et
 * http://www.jstorimer.com/blogs/workingwithcode/7766081-5-reasons-you-should-use-ri-to-read-ruby-documentation
 * http://ruby-doc.org/ (The same but in your browser.)
 * https://www.udemy.com/blog/modern-language-wars/ (Interesting video about ruby vs other languages(Nov 2012))
-http://www.pragtob.info/rails-beginner-cheatsheet/
 
 ### Books
-* https://www.railstutorial.org/book
 * Beginning Ruby From Novice to Professional, Edition By Peter Cooper
 * Medium-advanced books: Practical Object-Oriented Design in Ruby: An Agile Primer (Addison-Wesley Professional Ruby Series)
 * Programming Ruby 1.9 & 2.0 (4th edition): The Pragmatic Programmers' Guide by Dave Thomas, with Chad Fowler and Andy Hunt
 
 ---
-# 2. HTML, CSS & Javascript
+# 2. Rails
+
+### Installation
+* http://guides.railsgirls.com/install/
+* http://docs.railsbridge.org/installfest/choose_your_operating_system
+
+* http://railsgirlsberlin.github.io/basic-curriculum/attendee_tutorial.html (Build your first app)
+* http://rubyonrailstutor.github.io
+* http://railsforzombies.org/
+
+### Books
+* https://www.railstutorial.org/book
+
+### Documentation
+
+* http://www.pragtob.info/rails-beginner-cheatsheet/
+
+---
+# 3. HTML, CSS & Javascript
 
 ### Tutorials
 * http://opentechschool.github.io/html-css-beginners/ (html & css)
@@ -65,7 +77,7 @@ http://www.pragtob.info/rails-beginner-cheatsheet/
 * https://developer.mozilla.org/de/docs/Web/JavaScript (javascript)
 
 ---
-# 3. Python & Django
+# 4. Python & Django
 
 ### Tutorials
 * http://opentechschool.github.io/python-beginners/ (python)
