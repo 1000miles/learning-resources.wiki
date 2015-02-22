@@ -54,6 +54,7 @@ http://www.pragtob.info/rails-beginner-cheatsheet/
 * http://opentechschool.github.io/github-from-scratch/(github)
 * http://www.codecademy.com/tracks/web (html & css)
 * http://www.codecademy.com/tracks/javascript (javascript)
+* https://dash.generalassemb.ly/
 
 ### Documentary
 * https://developer.mozilla.org/de/docs/Web/HTML (html)
