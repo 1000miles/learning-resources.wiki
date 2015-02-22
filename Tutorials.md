@@ -14,6 +14,7 @@ one collection, many resources (e.g. ruby, javascript, html/css, html5, css3, et
 * https://rubymonk.com/
 * http://www.codewars.com/
 * http://ruby.learncodethehardway.org (Learn Ruby from exercises and step by step.)
+* http://rubyforwebdesigners.com
 
 
 ### Video Tutorials
