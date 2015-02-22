@@ -85,3 +85,8 @@ one collection, many resources (e.g. ruby, javascript, html/css, html5, css3, et
 * http://opentechschool.github.io/python-data-intro/ (python)
 * http://django-marcador.keimlink.de/ (django)
 
+---
+# 5. Shell/Terminal
+
+### Command Line Crash Course
+* http://cli.learncodethehardway.org/book/
